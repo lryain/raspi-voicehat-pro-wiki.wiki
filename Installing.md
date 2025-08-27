@@ -10,7 +10,7 @@ to see it!
 ```s
 git clone -b (your raspi os version) https://github.com/lryain/raspi-voicehat-pro
 
-cd seeed-voicecard
+cd raspi-voicehat-pro
 sudo ./install.sh
 sudo reboot
 ```
