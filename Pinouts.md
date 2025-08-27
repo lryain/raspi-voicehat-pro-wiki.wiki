@@ -2,7 +2,7 @@
 
 <img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-03.jpg" width="480" height="480" alt="button">
 <br/>
-<img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-pinout-01.jpg" width="380" height="260" alt="button">
+<img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-pinout-01.jpg" width="360" height="360" alt="button">
 
 
 ## Power
@@ -57,4 +57,4 @@ SCL, SDA - I2C data for the STEMMA QT / Qwiic / Grove connector. Can also [use w
 <img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/stemma.png" width="380" height="240" alt="stemma">
 <br/>
 
-[[Raspberry Pi Setup](https://learn.adafruit.com/adafruit-voice-bonnet/raspberry-pi-setup)](url)
+[Raspberry Pi Setup](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Raspberry%E2%80%90Pi%E2%80%90Setup)
