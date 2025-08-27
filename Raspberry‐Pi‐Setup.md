@@ -18,7 +18,8 @@ Next, let’s update Python’s setup tools to avoid any future issues:
 sudo apt install --upgrade python3-setuptools
 ```  
 
-Here’s what this step should look like in your terminal (for reference):  
+Here’s what this step should look like in your terminal (for reference):
+<br/>
 <img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-voicehat-python-depens-install.png" alt="Installing Python dependencies in Raspberry Pi Terminal">  
 
 
