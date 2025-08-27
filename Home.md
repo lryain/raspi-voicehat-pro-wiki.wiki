@@ -1,49 +1,64 @@
-# 树莓派WM8960语音扩展板：给树莓派装上“超感知音频系统”
-你的树莓派本就是块超酷电子大脑，现在加个树莓派WM8960语音扩展板（Voice Hat），直接解锁“听声辨位+清晰发声”双技能！自带双麦克风+双1W扬声器接口，靠WM8960高品质I2S编解码器拉满音质，从Pi Zero到Pi 5全兼容（除了初代老古董，闭眼冲都适配）～  
-
-## [演示视频](【你要的改进版树莓派音频扩展板来了！】 https://www.bilibili.com/video/BV1e5eyznEhV/?share_source=copy_web&vd_source=51c54696e003099105eda7cf3b303063)
-
-![树莓派语音扩展板示意图](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-01.jpg?raw=true)
-
-当树莓派遇上这款基于WM8960的专业音频扩展板，开发火花即刻迸发！它专为追求极致语音交互体验的开发者而生，不止是一块扩展板，更是让树莓派“耳聪目明”的核心利器，让你的创意从“能发声”升级为“会对话”。
-
-## 核心狠活
-- WM8960编解码器坐镇，输入输出全靠I2S数字音频，音质稳得一批  
-- 双模拟麦克风专业差分布线（左+右声道），保证干净的立体音频采集
-- 双1W扬声器接口，发声够响亮  
-- 3.5mm立体声耳机/线路输出，插耳机、接音箱都方便  
-- 所有带2×20针的Pi都能插，兼容性拉满  
+[中文](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Overview%E2%80%90CN)
+# Raspberry Pi WM8960 Audio HAT: Equip Your Raspberry Pi with a "Super-Sensitive Audio System"  
+Your Raspberry Pi is already a fantastic electronic "brain"—now, add the Raspberry Pi WM8960 Audio HAT (Voice Hat), and it will instantly unlock two key capabilities: **sound localization** and **clear audio output**! It comes with dual microphones and dual 1W speaker interfaces, and leverages the high-quality WM8960 I2S codec to deliver top-tier audio performance. It is fully compatible with Raspberry Pi models from Pi Zero to Pi 5 (excluding the very first-generation "vintage" model—you can choose it with confidence, as compatibility is guaranteed)!  
 
 
-![树莓派语音扩展板套件](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-03-kit.jpg?raw=true)
+## [Demo Video](【你要的改进版树莓派音频扩展板来了！】 https://www.bilibili.com/video/BV1e5eyznEhV/?share_source=copy_web&vd_source=51c54696e003099105eda7cf3b303063)  
 
-## 一、三大核心优势，重构音频开发体验
-### 1. 差分Mic方案：听声辨位，清晰捕捉每一丝声音
-告别单端麦克风的嘈杂干扰，扩展板采用专业级差分麦克风设计，搭配WM8960的高性能24位Σ-Δ ADC（模数转换）。在关键参数上，其ADC信噪比（A加权）可达94dB ，采样率覆盖8kHz、11.025kHz、12kHz、16kHz、22.05kHz、24kHz、32kHz、44.1kHz以及48kHz，能满足多种场景下的音频采集需求 。在3.3V供电、48kHz采样率时，总谐波失真（THD）低至-82dB ，确保采集的音频信号精准且纯净。
-双麦克风加持下，不仅能精准捕捉嘈杂环境下的语音指令、细腻的立体声录音，还能实现基础声音定位，让树莓派“听”得更准、更立体。板载麦克风增益调节旋钮，可实时适配不同场景音量，灵活应对多样需求。
+![Raspberry Pi Audio HAT Diagram](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-01.jpg?raw=true)  
 
-### 2. 集成1W立体声功放：清晰发声，一站式音频闭环
-无需额外外接功放模块，扩展板内置WM8960的立体声D类扬声器驱动。在5V供电时，每声道可向8Ω负载输出1W功率，效率高达87%，PSRR（电源抑制比）达70dB@217Hz，有效隔绝电源噪声，保障输出音频清晰稳定。该芯片支持4Ω/8Ω扬声器直接驱动，极大提升了使用的便捷性。
-从语音采集、WM8960芯片处理到实时音频播放，一条线连接树莓派即可搭建完整“听-思-说”闭环。开发语音助手、智能音箱原型？告别繁琐接线；同时预留3.5mm立体声耳机/线路输出接口，插耳机、接音箱都方便，满足多场景音频输出。
+When the Raspberry Pi meets this professional audio HAT based on the WM8960 chip, creative development sparks fly instantly! Designed specifically for developers pursuing an exceptional voice interaction experience, this isn’t just an expansion board—it’s the core tool that makes the Raspberry Pi "sharp-eared and articulate," elevating your projects from "able to produce sound" to "capable of conversation."  
 
-### 3. 即插即用，无缝兼容树莓派生态
-专为树莓派4B/5等机型设计，通过I2S数字音频接口与GPIO完美对接，支持树莓派官方系统及主流Linux发行版。WM8960支持主/从模式切换，兼容I2S、左对齐、右对齐、DSP模式等多种音频格式，可灵活匹配树莓派逻辑。 
-配套提供详细驱动安装指南、Python/C语言开发示例（含ADC/DAC配置、音量控制代码），新手也能快速上手，让树莓派瞬间变身专业语音交互开发平台。
 
-## 二、隐藏彩蛋功能，扩展无上限
-PCB板没浪费一点空间，还塞了超多用料：
-- **物理按键**：切模式、唤醒语音助手…功能自定义，适配多样交互场景；  
-- **三颗DotStar RGB灯**：搞灯光反馈、玩彩虹灯效，颜值和实用性拉满；  
-- **STEMMA QT接口**：I2C传感器、OLED屏啥的，插上就能用，拓展感知能力；  
-- **3针JST STEMMA接口**：接NeoPixel灯串、继电器、舵机，大配件也能轻松连，让创意更丰富。
+## Core Features  
+- Powered by the WM8960 codec, it relies on I2S digital audio for both input and output, ensuring rock-solid audio quality.  
+- Dual analog microphones with professional differential wiring (left + right channels) for clean stereo audio capture.  
+- Dual 1W speaker interfaces for loud and clear sound output.  
+- 3.5mm stereo headphone/line-out port for easy connection to headphones or external speakers.  
+- Compatible with all Raspberry Pi models featuring a 2×20 pin header—maximum compatibility guaranteed.  
 
-## 三、解锁N种开发可能，创意不设限
-- **智能语音助手**：结合AI算法，依托WM8960低噪声录音，打造专属唤醒词系统；  
-- **高品质录音设备**：立体声采集+芯片内置高pass滤波器，满足播客、现场录音需求；  
-- **便携式音频终端**：功放+麦克风二合一，适配户外设备、智能家居，低功耗（模拟2.7V-3.6V，数字1.71V-3.6V）更适合移动场景；  
-- **教育与科研**：为语音信号处理、声学分析提供低成本平台，可基于芯片ALC、噪声门功能开展实验。
 
-## 四、小白也能玩，轻松上手无压力
-不用动手组装！直接扣在Pi的针脚上，跑个安装脚本配置好麦克风和扬声器驱动，搞定～之后Pi就有立体声输入输出，软件里认设备跟普通音箱/麦克风没区别，放歌、录音超简单。想叠其他扩展板？装个2×20堆叠排针，接口直接引出来，多层扩展都不怕～  
+![Raspberry Pi Audio HAT Kit](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-03-kit.jpg?raw=true)  
 
-从智能家居到机器人交互，从语音控制到音频分析——这款WM8960语音扩展板，让树莓派“听见”世界，“说出”创意，用专业级音频，赋能每一个想法发声！ 
+
+## I. Three Core Advantages: Redefining the Audio Development Experience  
+### 1. Differential Microphone Design: Localize Sound and Capture Every Nuance Clearly  
+Say goodbye to the noisy interference of single-ended microphones. The HAT adopts a professional-grade differential microphone design, paired with the WM8960’s high-performance 24-bit Σ-Δ ADC (Analog-to-Digital Converter). In terms of key parameters:  
+- Its ADC signal-to-noise ratio (A-weighted) reaches 94dB.  
+- Sampling rates cover 8kHz, 11.025kHz, 12kHz, 16kHz, 22.05kHz, 24kHz, 32kHz, 44.1kHz, and 48kHz, meeting audio capture needs across various scenarios.  
+- At 3.3V power supply and 48kHz sampling rate, the total harmonic distortion (THD) is as low as -82dB, ensuring accurate and pure captured audio signals.  
+
+With dual microphones, the HAT not only accurately captures voice commands in noisy environments and detailed stereo recordings but also enables basic sound localization—helping the Raspberry Pi "hear" more accurately and in stereo. It also features an on-board microphone gain adjustment knob, allowing real-time adaptation to volume levels in different scenarios for flexible usability.  
+
+
+### 2. Integrated 1W Stereo Amplifier: Clear Audio Output for a One-Stop Audio Loop  
+No need for an external power amplifier module—the HAT has a built-in stereo Class-D speaker driver from the WM8960. When powered by 5V, each channel can deliver 1W of power to an 8Ω load, with an efficiency of up to 87%. Its Power Supply Rejection Ratio (PSRR) reaches 70dB@217Hz, effectively isolating power supply noise to ensure clear and stable audio output. The chip supports direct driving of 4Ω/8Ω speakers, greatly enhancing ease of use.  
+
+From voice capture and WM8960 chip processing to real-time audio playback, a single connection to the Raspberry Pi builds a complete "listen-think-speak" loop. Developing a voice assistant or smart speaker prototype? No more tedious wiring! Additionally, a 3.5mm stereo headphone/line-out port is reserved for easy connection to headphones or speakers, meeting audio output needs in multiple scenarios.  
+
+
+### 3. Plug-and-Play, Seamless Compatibility with the Raspberry Pi Ecosystem  
+Tailored for Raspberry Pi models like 4B/5, it connects perfectly to the GPIO via the I2S digital audio interface and supports the official Raspberry Pi OS as well as mainstream Linux distributions. The WM8960 supports master/slave mode switching and is compatible with multiple audio formats (I2S, left-aligned, right-aligned, DSP mode), allowing flexible matching with Raspberry Pi logic.  
+
+Comprehensive supporting resources are provided, including detailed driver installation guides and Python/C development examples (covering ADC/DAC configuration and volume control code). Even beginners can get started quickly, turning the Raspberry Pi into a professional voice interaction development platform in an instant.  
+
+
+## II. Hidden "Easter Egg" Features: Unlimited Expansion  
+No space on the PCB is wasted—we’ve packed in extra useful components:  
+- **Physical Buttons**: Customizable functions such as mode switching and voice assistant activation, adapting to diverse interaction scenarios.  
+- **Three DotStar RGB LEDs**: Perfect for lighting feedback or rainbow light effects, combining aesthetics with practicality.  
+- **STEMMA QT Interface**: Plug-and-play compatibility with I2C sensors, OLED screens, etc., expanding sensory capabilities.  
+- **3-Pin JST STEMMA Interface**: Easily connects to NeoPixel light strips, relays, servos, and other larger accessories to enrich your creative projects.  
+
+
+## III. Unlock Countless Development Possibilities—No Limits to Creativity  
+- **Smart Voice Assistants**: Combine with AI algorithms and leverage the WM8960’s low-noise recording to build a custom wake word system.  
+- **High-Quality Recording Devices**: Stereo capture plus the chip’s built-in high-pass filter meets needs for podcasts and on-site recording.  
+- **Portable Audio Terminals**: Integrated amplifier and microphones make it suitable for outdoor devices and smart homes; its low power consumption (2.7V-3.6V for analog, 1.71V-3.6V for digital) makes it ideal for mobile scenarios.  
+- **Education and Research**: Provides a low-cost platform for voice signal processing and acoustic analysis, with experiments achievable using the chip’s ALC (Automatic Level Control) and noise gate functions.  
+
+
+## IV. Easy to Use for Beginners—No Stress Getting Started  
+No assembly required! Simply plug it onto the Pi’s pin header, run an installation script to configure the microphone and speaker drivers, and you’re all set. After that, the Pi will have stereo input and output capabilities—recognizing the device in software is just like using a regular speaker/microphone, making music playback and recording super simple. Want to stack other expansion boards? Install a 2×20 stacking header to extend the interfaces directly—even multi-layer expansion is hassle-free!  
+
+From smart homes to robot interaction, from voice control to audio analysis—this WM8960 Audio HAT lets your Raspberry Pi "hear" the world and "speak" your creativity. With professional-grade audio performance, it empowers every idea to "make its voice heard"!
