@@ -3,12 +3,12 @@
 Your Raspberry Pi is already a fantastic electronic "brain"—now, add the Raspberry Pi WM8960 Audio HAT (Voice Hat), and it will instantly unlock two key capabilities: **sound localization** and **clear audio output**! It comes with dual microphones and dual 1W speaker interfaces, and leverages the high-quality WM8960 I2S codec to deliver top-tier audio performance. It is fully compatible with Raspberry Pi models from Pi Zero to Pi 5 (excluding the very first-generation "vintage" model—you can choose it with confidence, as compatibility is guaranteed)!  
 
 
-## [Demo Video](【Here’s the improved version of the Raspi audio hat you’ve been looking for!】 https://www.bilibili.com/video/BV1e5eyznEhV/?share_source=copy_web&vd_source=51c54696e003099105eda7cf3b303063)  
-
-![Raspberry Pi Audio HAT Diagram](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-01.jpg?raw=true)  
+## [Demo Video](【Here’s the improved version of the Raspi audio hat you’ve been looking for!】 https://www.bilibili.com/video/BV1e5eyznEhV/?share_source=copy_web&vd_source=51c54696e003099105eda7cf3b303063) 
+  
+<br/>
+<img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-01.jpg" width="360" height="360" alt="Raspberry Pi Audio HAT Diagram">
 
 When the Raspberry Pi meets this professional audio HAT based on the WM8960 chip, creative development sparks fly instantly! Designed specifically for developers pursuing an exceptional voice interaction experience, this isn’t just an expansion board—it’s the core tool that makes the Raspberry Pi "sharp-eared and articulate," elevating your projects from "able to produce sound" to "capable of conversation."  
-
 
 ## Core Features  
 - Powered by the WM8960 codec, it relies on I2S digital audio for both input and output, ensuring rock-solid audio quality.  
@@ -16,10 +16,9 @@ When the Raspberry Pi meets this professional audio HAT based on the WM8960 chip
 - Dual 1W speaker interfaces for loud and clear sound output.  
 - 3.5mm stereo headphone/line-out port for easy connection to headphones or external speakers.  
 - Compatible with all Raspberry Pi models featuring a 2×20 pin header—maximum compatibility guaranteed.  
-
-
-![Raspberry Pi Audio HAT Kit](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-03-kit.jpg?raw=true)  
-
+ 
+<br/>
+<img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-03-kit.jpg" width="360" height="360" alt="Raspberry Pi Audio HAT Kit">
 
 ## I. Three Core Advantages: Redefining the Audio Development Experience  
 ### 1. Differential Microphone Design: Localize Sound and Capture Every Nuance Clearly  
@@ -63,4 +62,4 @@ No assembly required! Simply plug it onto the Pi’s pin header, run an installa
 
 From smart homes to robot interaction, from voice control to audio analysis—this WM8960 Audio HAT lets your Raspberry Pi "hear" the world and "speak" your creativity. With professional-grade audio performance, it empowers every idea to "make its voice heard"!
 
-[Pinouts](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Pinouts)
+<div style="text-align: right;">---------------------- Next page =>> <a href="https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Pinouts">Pinouts</a></div>
