@@ -57,4 +57,4 @@ SCL, SDA - I2C data for the STEMMA QT / Qwiic / Grove connector. Can also [use w
 <img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/stemma.png" width="380" height="240" alt="stemma">
 <br/>
 
-[Overview](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Home) <<= Previous page ---------------------- || ---------------------- Next page =>> [Raspberry Pi Setup](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Raspberry%E2%80%90Pi%E2%80%90Setup)
+[Overview](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Overview) <<= Previous page ---------------------- || ---------------------- Next page =>> [Raspberry Pi Setup](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Raspberry%E2%80%90Pi%E2%80%90Setup)
