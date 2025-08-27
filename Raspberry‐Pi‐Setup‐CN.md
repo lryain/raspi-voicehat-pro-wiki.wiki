@@ -18,7 +18,8 @@ sudo apt-get -y upgrade
 sudo apt install --upgrade python3-setuptools
 ```
 
-下图展示了该步骤在终端中的显示效果（供参考）：  
+下图展示了该步骤在终端中的显示效果（供参考）：
+<br/>
 <img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-voicehat-python-depens-install.png" width="380" height="240" alt="在树莓派终端中安装Python依赖包">  
 
 
