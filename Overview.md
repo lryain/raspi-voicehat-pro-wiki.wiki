@@ -62,3 +62,5 @@ No space on the PCB is wasted—we’ve packed in extra useful components:
 No assembly required! Simply plug it onto the Pi’s pin header, run an installation script to configure the microphone and speaker drivers, and you’re all set. After that, the Pi will have stereo input and output capabilities—recognizing the device in software is just like using a regular speaker/microphone, making music playback and recording super simple. Want to stack other expansion boards? Install a 2×20 stacking header to extend the interfaces directly—even multi-layer expansion is hassle-free!  
 
 From smart homes to robot interaction, from voice control to audio analysis—this WM8960 Audio HAT lets your Raspberry Pi "hear" the world and "speak" your creativity. With professional-grade audio performance, it empowers every idea to "make its voice heard"!
+
+[Pinouts](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Pinouts)
