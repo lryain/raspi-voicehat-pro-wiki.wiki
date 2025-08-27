@@ -62,4 +62,6 @@ No assembly required! Simply plug it onto the Pi’s pin header, run an installa
 
 From smart homes to robot interaction, from voice control to audio analysis—this WM8960 Audio HAT lets your Raspberry Pi "hear" the world and "speak" your creativity. With professional-grade audio performance, it empowers every idea to "make its voice heard"!
 
-<div style="text-align: right;">---------------------- Next page =>> <a href="https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Pinouts">Pinouts</a></div>
+<div style="text-align: right; margin-top: 1em;">
+  &nbsp;&nbsp;&nbsp;Next page =>> <a href="https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Pinouts">Pinouts</a>
+</div>
