@@ -1,6 +1,8 @@
 # 树莓派WM8960语音扩展板：给树莓派装上“超感知音频系统”
 你的树莓派本就是块超酷电子大脑，现在加个树莓派WM8960语音扩展板（Voice Hat），直接解锁“听声辨位+清晰发声”双技能！自带双麦克风+双1W扬声器接口，靠WM8960高品质I2S编解码器拉满音质，从Pi Zero到Pi 5全兼容（除了初代老古董，闭眼冲都适配）～  
 
+## [演示视频](【你要的改进版树莓派音频扩展板来了！】 https://www.bilibili.com/video/BV1e5eyznEhV/?share_source=copy_web&vd_source=51c54696e003099105eda7cf3b303063)
+
 ![树莓派语音扩展板示意图](https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-wm8960-audio-hat-01.jpg?raw=true)
 
 当树莓派遇上这款基于WM8960的专业音频扩展板，开发火花即刻迸发！它专为追求极致语音交互体验的开发者而生，不止是一块扩展板，更是让树莓派“耳聪目明”的核心利器，让你的创意从“能发声”升级为“会对话”。
