@@ -19,7 +19,7 @@ sudo apt install --upgrade python3-setuptools
 ```  
 
 Here’s what this step should look like in your terminal (for reference):  
-<img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-voicehat-python-depens-install.png" width="380" height="240" alt="Installing Python dependencies in Raspberry Pi Terminal">  
+<img src="https://github.com/lryain/raspi-voicehat-pro-wiki/blob/main/assets/v1.2.1/raspi-voicehat-python-depens-install.png" alt="Installing Python dependencies in Raspberry Pi Terminal">  
 
 
 ## Step 2: Set Up a Python Virtual Environment  
