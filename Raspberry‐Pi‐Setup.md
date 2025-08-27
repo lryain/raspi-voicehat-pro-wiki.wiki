@@ -56,3 +56,5 @@ You’ll know it’s active if you see `(env)` at the start of your terminal pro
 
 
 And that’s it! You now have a fully updated Raspberry Pi with a clean, organized Python environment—ready to work with your HAT.
+
+[Pinouts](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Pinouts) <<= Previous page ---------------------- || ---------------------- Next page =>> [Installing](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Installing)
