@@ -15,6 +15,9 @@ sudo apt-get -y upgrade
 Next, let’s update Python’s setup tools to avoid any future issues:  
 
 ```bash
+
+
+[Raspberry Pi Setup](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Raspberry%E2%80%90Pi%E2%80%90Setup) <<= Previous page ---------------------- || ---------------------- Next page =>> [Installing](https://github.com/lryain/raspi-voicehat-pro-wiki/wiki/Installing)
 sudo apt install --upgrade python3-setuptools
 ```  
 
