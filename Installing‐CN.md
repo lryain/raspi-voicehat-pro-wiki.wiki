@@ -21,16 +21,23 @@ You need confirm your raspberry pi's os version, you can:
 uname -a
 to see it!
 
-```s
-git clone -b (your raspi os version) https://github.com/lryain/raspi-voicehat-pro
+重要：确定你的树莓派系统内核版本：
+dmesg | grep "Linux version"
+输出：
+[    0.000000] Linux version 5.15.74-v8+ (dom@buildbot) (aarch64-linux-gnu-gcc-8 (Ubuntu/Linaro 8.4.0-3ubuntu1) 8.4.0, GNU ld (GNU Binutils for Ubuntu) 2.34) #1595 SMP PREEMPT Wed Oct 26 11:07:24 BST 2022
 
-继续执行以下命令完成安装：
+然后根据版本号，检出对应的驱动，这里的linux版本号为：5.15，那么你应该指定git分支：-b v5.15
+```s
+git clone -b v5.15 https://github.com/lryain/raspi-voicehat-pro
+```
+完整的命令如下：
+
 ```bash
 cd ~
 sudo apt-get install -y git wget
 git clone https://github.com/HinTak/seeed-voicecard
 cd seeed-voicecard
-git checkout v6.12
+git checkout v5.15
 sudo ./install.sh
 sudo reboot
 ```
@@ -49,15 +56,14 @@ sudo reboot
 ```bash
 sudo aplay -l
 ```
-在输出结果的末尾，你应能看到目标声卡的信息。  
-（此处应有图片：adafruit_products_Screenshot_2024-04-10_at_9.21.31_AM.png）
+在输出结果的末尾，你应能看到目标声卡的信息，记住你的声卡编号。
 
 > 注意：对于树莓派 Zero、2 或 3 等型号，由于仅配备单个 HDMI 接口，声卡编号可能为“Card 2”而非“Card 3”。后续部分命令需根据实际编号调整。  
 > 若你的声卡编号与上述图片不符，请记录下实际编号，后续步骤会用到。
 
 你可以使用 `alsamixer` 工具调节音量：
 - 运行 `alsamixer` 后，按 `F6` 或 `s` 键选择目标声卡，再通过方向键调整音量。  
-（此处应有图片：adafruit_products_image.png）
+
 
 通常将音量调至 **60% 左右**即可，既能保证足够响度，又可避免失真。
 
@@ -72,7 +78,6 @@ speaker-test -c2
 此时你应能从耳机/扬声器中听到白噪音。若未听到声音，可能需要修改 `-c` 参数后的数字（即声卡编号），使其与你的实际声卡编号匹配。
 
 > 再次提醒：若没有声音，请先确认音频开关是否已开启！  
-（此处应有图片：adafruit_products_image.png）
 
 
 ## 麦克风测试
