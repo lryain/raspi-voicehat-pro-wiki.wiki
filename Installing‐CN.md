@@ -1,5 +1,7 @@
 # 安装
 
+参考视频：https://www.bilibili.com/video/BV1gyq3BkEcx/
+
 ## 音频设置
 
 首先，请确保你已安装 I2C 支持，具体操作方法可参考上一页（Blinka 设置）的说明！
