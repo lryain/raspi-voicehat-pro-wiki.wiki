@@ -36,9 +36,8 @@ git clone -b v5.15 https://github.com/lryain/raspi-voicehat-pro
 ```bash
 cd ~
 sudo apt-get install -y git wget
-git clone https://github.com/HinTak/seeed-voicecard
-cd seeed-voicecard
-git checkout v5.15
+git clone -b v5.15 https://github.com/lryain/raspi-voicehat-pro
+cd raspi-voicehat-pro
 sudo ./install.sh
 sudo reboot
 ```
