@@ -39,8 +39,8 @@ Clone the driver repo (example):
 ```bash
 cd ~
 sudo apt-get install -y git wget
-git clone https://github.com/HinTak/seeed-voicecard
-cd seeed-voicecard
+git clone https://github.com/lryain/raspi-voicehat-pro
+cd raspi-voicehat-pro
 # switch to a branch that matches your kernel, e.g. v5.15
 git checkout v5.15
 sudo ./install.sh
